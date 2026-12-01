@@ -13,6 +13,8 @@ const floors: Record<string, [string, string]> = {
   undici: ['8.12.2', 'GHSA-xjj6-f33q-929c'],
   hono: ['4.13.18', 'GHSA-h25j-2p75-qj33'],
   '@hono/node-server': ['2.1.6', 'GHSA-jpvv-r467-5p4w'],
+  ws: ['8.23.0', 'GHSA-37g9-w4hg-h9qr'],
+  'cross-spawn': ['7.1.0', 'GHSA-ghv9-86vm-4v8m'],
 }
 
 const atLeast = (version: string, floor: string) => {
