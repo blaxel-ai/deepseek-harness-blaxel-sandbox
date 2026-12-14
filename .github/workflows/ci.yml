@@ -19,9 +19,9 @@ jobs:
         node: [22, 24]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/action-setup@v6.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.node }}
           cache: pnpm
@@ -39,9 +39,9 @@ jobs:
       - name: Isolate the test profile and runtime
         run: |
           printf 'DSH_HOME=%s/dsh-e2e\nDSH_BLAXEL_RUNTIME_CACHE=%s/dsh-runtime\nDSH_TEST_LAUNCHER=%s/dsh-e2e/profiles/web/node_modules/@blaxel/dsh-sandbox/dist/cli.js\n' "$RUNNER_TEMP" "$RUNNER_TEMP" "$RUNNER_TEMP" >> "$GITHUB_ENV"
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/action-setup@v6.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.node }}
           cache: pnpm
@@ -57,7 +57,7 @@ jobs:
             "$PWD/blaxel-dsh-sandbox-${VERSION}.tgz"
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm e2e
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@v7.0.2
         if: failure()
         with:
           name: playwright-results-${{ matrix.node }}
@@ -72,9 +72,9 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/action-setup@v6.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: pnpm
@@ -126,9 +126,9 @@ jobs:
       BL_API_KEY: ${{ secrets.BL_API_KEY }}
       BL_WORKSPACE: ${{ secrets.BL_WORKSPACE }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: pnpm/action-setup@v6.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: pnpm
@@ -153,10 +153,10 @@ jobs:
       contents: read
       actions: read
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
       - name: Send the failure DM
