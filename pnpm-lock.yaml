@@ -100,8 +100,8 @@ importers:
         specifier: 1.10.0
         version: 1.10.0(@modelcontextprotocol/sdk@1.32.1)(@smithy/signature-v4@5.7.6)(google-auth-library@10.9.1)(undici@7.30.1)(ws@8.23.4)(zod@4.6.6)
       skills:
-        specifier: 1.11.0
-        version: 1.11.0
+        specifier: 1.12.2
+        version: 1.12.2
       ws:
         specifier: 8.23.4
         version: 8.23.4
@@ -2535,8 +2535,8 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  skills@1.11.0:
-    resolution: {integrity: sha512-vR7f/MGsM35UERuDF+puDh/7I4YtJEouYMnw1VplAeyvPLu9+sec4Cph6xsZbP0kUpQUEzczb1J5k1SUMFrfrw==}
+  skills@1.12.2:
+    resolution: {integrity: sha512-pXKuBx29GnNqtZcXRmb8tyHhk+IrV62UCLWG0ADeKcsEmlybkWjyy5LG9Lk+JOHBj8g8DmJDj/pKhh/tNoRbeQ==}
     engines: {node: '>=22.20.0'}
     hasBin: true
 
@@ -5029,7 +5029,7 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
-  skills@1.11.0:
+  skills@1.12.2:
     dependencies:
       nostics: 1.4.0
       tar: 8.2.2
